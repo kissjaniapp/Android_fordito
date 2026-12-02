@@ -1,3 +1,2 @@
 # AI Hangfordító
-Magyar–angol beszédfordító Androidra.
-A kezelőfelület alapértelmezetten magyar, angolra váltható.
+Android, angol–magyar beszédfordító. Magyar alapértelmezett kezelőfelület. APK: Actions / Android APK / Artifacts.
